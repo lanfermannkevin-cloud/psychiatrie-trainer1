@@ -1,4 +1,4 @@
-const CACHE = 'psychiatrie-trainer-v2-med-review-20261214';
+const CACHE = 'psychiatrie-trainer-v2-awmf-20261214';
 const ASSETS = ['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('psychiatrie-trainer-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
