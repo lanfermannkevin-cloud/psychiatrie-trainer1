@@ -16,10 +16,31 @@ Inventar: 37 Wirkstoffprofile mit 111 daraus generierten Gruppen-/Mechanismus-/U
 | Agomelatin | Leberwertkontrollen und Abbruchkriterien. | [EMA Fachinformation Valdoxan, 4.4](https://www.ema.europa.eu/de/documents/product-information/valdoxan-epar-product-information_de.pdf) |
 | Sertralin | 50 mg Start bei Depression, Höchstdosis 200 mg, indikationsabhängige Titration. | [Zoloft Fachinformation, 4.2](https://www.fachinfo.de/fi/detail/000405/zoloft-r-50-100-mg-filmtabletten) |
 | Lamotrigin | Valproat-Interaktion und Warnhinweise bei Exanthem. | [Lamotrigin dura Fachinformation, 4.2/4.4/4.5](https://www.fachinfo.de/fi/detail/022403/lamotrigin-dura-tabletten) |
-| Lithium | NICE-Ziel 0,6–0,8 mmol/l bei Ersteinstellung, 12-Stunden-Spiegel, NSAR-Risiko. | [NICE CG185](https://www.nice.org.uk/guidance/cg185/chapter/Recommendations), [ISBD/IGSLI](https://pmc.ncbi.nlm.nih.gov/articles/PMC6688930/) |
+| Lithium | Frage umgestellt auf unipolare Depression: Zielwert 0,6–0,8 mmol/l nach NVL Anhang 3; nicht pauschal auf bipolare Phasenprophylaxe oder Manie übertragbar. 12-Stunden-Spiegel und NSAR-Risiko bleiben separate Lerninhalte. | [NVL Unipolare Depression, Anhang 3](https://www.leitlinien.de/themen/depression/version-3/anhang-3), [AWMF Bipolare Störungen 038-019](https://register.awmf.org/de/leitlinien/detail/038-019) (ältere Fassung abgelaufen; Aktualisierung angemeldet) |
 
 ## Offen
 - Vollständige Einzelprüfung aller 37 Wirkstoffe (zugelassene Indikationen, Wirkmechanismus, UAW, Interaktionen, Kontraindikationen, Sonderpopulationen) anhand präparatespezifischer aktueller Fachinformationen.
 - Vollständiger Abgleich jedes der 27 Diagnoseprofile einschließlich Ausschlüssen, Mindestdauer, Kriterienzahl und konkreten GM-/MMS-Unterkodes mit WHO DCR/CDDG bzw. CDDR; die WHO-PDFs waren teilweise nicht vollständig abrufbar.
 - Kontrolle jeder generierten falschen Antwort auf Eindeutigkeit; vergleichende UAW-Profile und Sortierungen sind didaktische Tendenzen, keine absoluten Ranglisten.
 - Unabhängige medizinische Zweitprüfung, klinische Endfreigabe und Browser-/iOS-Regressionstest.
+
+## Deutsche Leitlinienbasis – 14.12.2026
+Therapeutische Empfehlungen primär nach AWMF und NVL. Keine britischen Leitlinien als aktive Referenz. Diagnostik nach WHO DCR/CDDG bzw. CDDR, Kodes nach BfArM, Arzneimittelsicherheit nach Fachinformationen und behördlichen Mitteilungen. Alle 27 Diagnoseprofile wurden einer deutschen Leitlinie oder einer expliziten Referenzlücke zugeordnet. Dies ist ein Quellenregister, keine vollständige inhaltliche Einzelvalidierung. Schizoaffektive und wahnhafte Störung: Schizophrenie-Leitlinie nur als differentialdiagnostischer Bezug. Anpassungsstörung: keine spezifische deutsche Leitlinie verifiziert. Gültigkeitsstatus gemäß verfügbaren Register- und Fachgesellschaftsangaben; ältere Fassungen und Konsultationsentwürfe ausdrücklich nicht als aktuelle Endfassung behandeln.
+
+| Thema | AWMF-Register |
+| --- | --- |
+| Unipolare Depression | [nvl-005](https://register.awmf.org/de/leitlinien/detail/nvl-005) |
+| Bipolare Störungen | [038-019](https://register.awmf.org/de/leitlinien/detail/038-019) – abgelaufene Fassung, Aktualisierung angemeldet |
+| Schizophrenie | [038-009](https://register.awmf.org/de/leitlinien/detail/038-009) – Version 5.0, 2026 |
+| Angst | [051-028](https://register.awmf.org/de/leitlinien/detail/051-028) – letzte verifizierte Fassung abgelaufen |
+| Zwang | [038-017](https://register.awmf.org/de/leitlinien/detail/038-017) |
+| PTBS und komplexe PTBS | [155-001](https://register.awmf.org/de/leitlinien/detail/155-001) – 2026 |
+| Persönlichkeitsfunktionen | [134-001](https://register.awmf.org/de/leitlinien/detail/134-001) |
+| Borderline | [038-015](https://register.awmf.org/de/leitlinien/detail/038-015) – letzte verifizierte Fassung abgelaufen |
+| Alkohol | [076-001](https://register.awmf.org/de/leitlinien/detail/076-001) – letzte verifizierte Fassung abgelaufen |
+| Opioide | [076-012](https://register.awmf.org/de/leitlinien/detail/076-012) – 2025 |
+| Delir | [109-001](https://register.awmf.org/de/leitlinien/detail/109-001), [030-006](https://register.awmf.org/de/leitlinien/detail/030-006) |
+| Demenzen | [038-013](https://register.awmf.org/de/leitlinien/detail/038-013) – Living Guideline |
+| ADHS | [028-045](https://register.awmf.org/de/leitlinien/detail/028-045) – ältere Fassung abgelaufen; Konsultation 2026 keine Endfassung |
+| Autismus | [028-018](https://register.awmf.org/de/leitlinien/detail/028-018), [028-047](https://register.awmf.org/de/leitlinien/detail/028-047) – letzte verifizierte Fassungen abgelaufen |
+| Essstörungen | [051-026](https://register.awmf.org/de/leitlinien/detail/051-026) – letzte verifizierte Fassung abgelaufen |
