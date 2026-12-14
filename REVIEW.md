@@ -44,3 +44,17 @@ Therapeutische Empfehlungen primär nach AWMF und NVL. Keine britischen Leitlini
 | ADHS | [028-045](https://register.awmf.org/de/leitlinien/detail/028-045) – ältere Fassung abgelaufen; Konsultation 2026 keine Endfassung |
 | Autismus | [028-018](https://register.awmf.org/de/leitlinien/detail/028-018), [028-047](https://register.awmf.org/de/leitlinien/detail/028-047) – letzte verifizierte Fassungen abgelaufen |
 | Essstörungen | [051-026](https://register.awmf.org/de/leitlinien/detail/051-026) – letzte verifizierte Fassung abgelaufen |
+
+## Erweiterung: Indikationsmatrix und Facharztprüfung – 14.12.2026
+- 37 Wirkstoffe: ausgewählte Zulassungsindikationen mit konkreten Präparate-/Behördenquellen, deutscher Leitlinienbezug sowie Off-label-Grenzen. Zulassungstexte sind keine vollständige Fachinformation; konkrete Alters-, Dosis- und Formulierungsbeschränkungen gesondert beachten. Leitlinienregister und Quellenverweise sind nicht gleichbedeutend mit geprüften Einzel-Empfehlungen.
+- 19 neue Indikationsfragen mit gezieltem Quellenbezug (NVL 7-6/7-7, S3 PTBS 2026, S3 Zwang 2022, S3 Schizophrenie Living 2025, S3 Demenzen 2026, EMA/Fachinformationen). Kein unabhängiges Review aller Antwortoptionen.
+- 31 weitere prüfungsorientierte Fragen und 8 mehrteilige Prüfungsgespräche (Psychopathologie, Notfälle, Psychotherapie, Gerontopsychiatrie, Somatik, Sucht, Recht/Ethik, biologische Verfahren und Therapieplanung). Orientierung an der [Weiterbildungsordnung der Ärztekammer Berlin](https://www.aekb.de/aerzt-innen/weiterbildung/weiterbildungsordnung); keine Originalprüfungsfragen.
+- Gesamtbestand 340 Lernaufgaben. Alle verfügen über Quellenhinweise und eine Prüfstatusangabe; Originalfragen mit offenen Einzelabgleichen bleiben entsprechend gekennzeichnet. Das Fragen-Prüfregister macht dies sichtbar. Eine vollständige medizinische Einzelprüfung aller 340 Fragen, insbesondere aller Distraktoren, sämtlicher Leitlinienempfehlungen, WHO-Diagnoseprofile und präparatespezifischer Sonderfälle, steht noch aus. Manche Fachinformationen waren nur auszugsweise zugänglich; abgelaufene Leitlinien werden nicht als aktuelle Endfassungen ausgegeben.
+- Technische Prüfung: JavaScript-Syntax, Aufbau des Fragenbestands mit Test-Stubs, eindeutige IDs/Antwortoptionen, vorhandene Lösungsschlüssel und Quellenmetadaten geprüft. Kein realer Browser-/iOS-End-to-End-Test.
+
+### Zentrale Quellen für die neuen Inhalte
+- [NVL Kapitel 7](https://www.leitlinien.de/themen/depression/version-3/kapitel-7), [Kapitel 5](https://www.leitlinien.de/themen/depression/version-3/kapitel-5), [Kapitel 12](https://www.leitlinien.de/themen/depression/version-3/kapitel-12)
+- [S3 PTBS 2026](https://register.awmf.org/de/leitlinien/detail/155-001), [Empfehlungen in Fachpublikation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13719847/)
+- [S3 Schizophrenie](https://register.awmf.org/de/leitlinien/detail/038-009), [Änderungen 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC13550050/)
+- [S3 Zwangsstörungen](https://register.awmf.org/de/leitlinien/detail/038-017), [S3 Demenzen](https://register.awmf.org/de/leitlinien/detail/038-013)
+- [BGB §1831](https://www.gesetze-im-internet.de/bgb/__1831.html), [BGB §1832](https://www.gesetze-im-internet.de/bgb/__1832.html), [BGB §1827](https://www.gesetze-im-internet.de/bgb/__1827.html)
